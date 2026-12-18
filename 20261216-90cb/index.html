@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>考研初试两天，考场流程走一遍 · 发布页</title>
+<style>
+  :root { --ink:#1c2b24; --muted:#6b7a72; --line:#dfe5e0; --bg:#f5f7f4; --accent:#1d5c42; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+        font:16px/1.65 -apple-system,"PingFang SC","Helvetica Neue",sans-serif; }
+  .wrap { max-width:720px; margin:0 auto; padding:16px 16px 48px; }
+  .bar { display:flex; justify-content:space-between; align-items:center;
+         font-size:13px; color:var(--muted); margin:4px 0 14px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:14px;
+          padding:16px; margin-bottom:14px; }
+  .label { font-size:12px; letter-spacing:.08em; color:var(--muted); margin-bottom:8px; }
+  #title { font-size:21px; font-weight:700; line-height:1.35; word-break:break-word; }
+  #body { white-space:pre-wrap; word-break:break-word; font-size:15px; line-height:1.75; margin:0; }
+  button { appearance:none; border:0; background:var(--accent); color:#fff;
+           font-size:15px; font-weight:600; padding:11px 16px; border-radius:10px; }
+  button:active { opacity:.8; }
+  .btnrow { margin-top:12px; }
+  .meta { font-size:12px; color:var(--muted); margin-top:8px; }
+  h2 { font-size:15px; margin:22px 0 10px; }
+  .shot { display:block; margin:0 0 14px; }
+  .shot img { width:100%; display:block; border-radius:12px; border:1px solid var(--line); background:#fff; }
+  .shot .cap { font-size:12px; color:var(--muted); margin-top:6px; text-align:center; }
+  .steps { background:#fff; border:1px solid var(--line); border-radius:14px; padding:14px 16px; font-size:14px; }
+  .steps li { margin:4px 0; }
+  .ok { color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar"><span>指北教育 · 手机发布页</span><span>20261216-90cb</span></div>
+
+  <div class="card">
+    <div class="label">标题</div>
+    <div id="title">考研初试两天，考场流程走一遍</div>
+    <div class="meta">宽度 14 格（上限 20） · 正文 328 字 · 4 张图</div>
+    <div class="btnrow"><button onclick="cp('title', this)">复制标题</button></div>
+  </div>
+
+  <div class="card">
+    <div class="label">正文 + 话题</div>
+    <pre id="body">2027 考研初试：12 月 19-20 日，两天四场。
+
+12/19 上午 8:30-11:30：政治 / 管综
+12/19 下午 14:00-17:00：外语
+12/20 上午 8:30-11:30：业务课一 / 专业基础综合
+12/20 下午 14:00 起：业务课二
+
+几个考场细节：
+① 准考证多打印几张，背包和笔袋各放一张。
+② 身份证一定在有效期内，临时身份证要提前问考点。
+③ 答题卡先涂姓名/考号，条形码按监考老师说的位置贴。
+④ 考完一科别对答案，中午睡 20 分钟比刷群有用。
+⑤ 第二天下午还有考试，别第一天晚上就放松。
+
+按准考证和考点公告准备，别带违规物品。
+
+#考研 #考研初试 #考研考场 #2027考研 #考试流程 #上岸</pre>
+    <div class="btnrow"><button onclick="cp('body', this)">复制正文</button></div>
+  </div>
+
+  <h2>图片（按 01 → 04 顺序选）</h2>
+  <a class="shot" href="01.jpg" target="_blank"><img src="01.jpg" alt="第1张"><div class="cap">01 / 04 · 点开看大图，长按保存</div></a><a class="shot" href="02.jpg" target="_blank"><img src="02.jpg" alt="第2张"><div class="cap">02 / 04 · 点开看大图，长按保存</div></a><a class="shot" href="03.jpg" target="_blank"><img src="03.jpg" alt="第3张"><div class="cap">03 / 04 · 点开看大图，长按保存</div></a><a class="shot" href="04.jpg" target="_blank"><img src="04.jpg" alt="第4张"><div class="cap">04 / 04 · 点开看大图，长按保存</div></a>
+
+  <div class="steps">
+    <b>手动发布</b>
+    <ol>
+      <li>先复制标题和正文，选图按 01 → 04</li>
+      <li>话题在正文末尾，发布前确认每个 # 都变蓝</li>
+      <li>原创声明打开再发</li>
+      <li>发完 30 分钟看有没有「未通过」</li>
+    </ol>
+  </div>
+</div>
+<script>
+function cp(id, btn) {
+  var txt = document.getElementById(id).innerText;
+  var done = function() { var old = btn.textContent; btn.textContent = '已复制'; setTimeout(function(){ btn.textContent = old; }, 1500); };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(txt).then(done).catch(function() { fallback(txt, done); });
+  } else { fallback(txt, done); }
+}
+function fallback(txt, done) {
+  var ta = document.createElement('textarea');
+  ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+  document.body.appendChild(ta); ta.select();
+  try { document.execCommand('copy'); done(); } catch (e) { alert('请长按文字手动复制'); }
+  document.body.removeChild(ta);
+}
+</script>
+</body>
+</html>

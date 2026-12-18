@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>上海考公｜机械硕士的选岗清单 · 发布页</title>
+<style>
+  :root { --ink:#1c2b24; --muted:#6b7a72; --line:#dfe5e0; --bg:#f5f7f4; --accent:#1d5c42; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+        font:16px/1.65 -apple-system,"PingFang SC","Helvetica Neue",sans-serif; }
+  .wrap { max-width:720px; margin:0 auto; padding:16px 16px 48px; }
+  .bar { display:flex; justify-content:space-between; align-items:center;
+         font-size:13px; color:var(--muted); margin:4px 0 14px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:14px;
+          padding:16px; margin-bottom:14px; }
+  .label { font-size:12px; letter-spacing:.08em; color:var(--muted); margin-bottom:8px; }
+  #title { font-size:21px; font-weight:700; line-height:1.35; word-break:break-word; }
+  #body { white-space:pre-wrap; word-break:break-word; font-size:15px; line-height:1.75; margin:0; }
+  button { appearance:none; border:0; background:var(--accent); color:#fff;
+           font-size:15px; font-weight:600; padding:11px 16px; border-radius:10px; }
+  button:active { opacity:.8; }
+  .btnrow { margin-top:12px; }
+  .meta { font-size:12px; color:var(--muted); margin-top:8px; }
+  h2 { font-size:15px; margin:22px 0 10px; }
+  .shot { display:block; margin:0 0 14px; }
+  .shot img { width:100%; display:block; border-radius:12px; border:1px solid var(--line); background:#fff; }
+  .shot .cap { font-size:12px; color:var(--muted); margin-top:6px; text-align:center; }
+  .steps { background:#fff; border:1px solid var(--line); border-radius:14px; padding:14px 16px; font-size:14px; }
+  .steps li { margin:4px 0; }
+  .ok { color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar"><span>指北教育 · 手机发布页</span><span>20261216-d382</span></div>
+
+  <div class="card">
+    <div class="label">标题</div>
+    <div id="title">上海考公｜机械硕士的选岗清单</div>
+    <div class="meta">宽度 14 格（上限 20） · 正文 410 字 · 3 张图</div>
+    <div class="btnrow"><button onclick="cp('title', this)">复制标题</button></div>
+  </div>
+
+  <div class="card">
+    <div class="label">正文 + 话题</div>
+    <pre id="body">指北教育 · 上海考公选岗
+
+用真实职位表，筛一份虚构条件的样本。
+条件（示例，虚构）：机械硕士 · 往届 · 党员 · 2年基层。
+
+按条件过完 1091 个岗位：
+可报 260 个，排除 831 个。
+冲 84 · 稳 97 · 保 79。
+排除里最多的三道卡口：性别不符 146 个、证书不符 99 个、仅限应届毕业生 70 个。
+
+首推：政协上海市委员会办公厅 综合管理类/二级主任科员及以下（招 3 人）（稳妥）
+为什么是它：党员限制缩小竞争 +10；基层经历限制缩小竞争 +5。
+
+我们怎么做的：
+1091 个岗位逐条拆硬条件，9 类门槛一条一条卡；
+能报的按竞争比和进面分排冲稳保；
+服务期、体测、备注猫腻逐条标出来。
+多层规则校验 + 人工复核，每个结论都能复核。
+
+条件不同，冲稳保就不同。置顶帖有完整样例，可以对照看。
+
+#上海公务员 #省考 #选岗 #考公 #择校 #上岸 #上海省考 #公务员考试</pre>
+    <div class="btnrow"><button onclick="cp('body', this)">复制正文</button></div>
+  </div>
+
+  <h2>图片（按 01 → 03 顺序选）</h2>
+  <a class="shot" href="01.jpg" target="_blank"><img src="01.jpg" alt="第1张"><div class="cap">01 / 03 · 点开看大图，长按保存</div></a><a class="shot" href="02.jpg" target="_blank"><img src="02.jpg" alt="第2张"><div class="cap">02 / 03 · 点开看大图，长按保存</div></a><a class="shot" href="03.jpg" target="_blank"><img src="03.jpg" alt="第3张"><div class="cap">03 / 03 · 点开看大图，长按保存</div></a>
+
+  <div class="steps">
+    <b>手动发布</b>
+    <ol>
+      <li>先复制标题和正文，选图按 01 → 03</li>
+      <li>话题在正文末尾，发布前确认每个 # 都变蓝</li>
+      <li>原创声明打开再发</li>
+      <li>发完 30 分钟看有没有「未通过」</li>
+    </ol>
+  </div>
+</div>
+<script>
+function cp(id, btn) {
+  var txt = document.getElementById(id).innerText;
+  var done = function() { var old = btn.textContent; btn.textContent = '已复制'; setTimeout(function(){ btn.textContent = old; }, 1500); };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(txt).then(done).catch(function() { fallback(txt, done); });
+  } else { fallback(txt, done); }
+}
+function fallback(txt, done) {
+  var ta = document.createElement('textarea');
+  ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+  document.body.appendChild(ta); ta.select();
+  try { document.execCommand('copy'); done(); } catch (e) { alert('请长按文字手动复制'); }
+  document.body.removeChild(ta);
+}
+</script>
+</body>
+</html>

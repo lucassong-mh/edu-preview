@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>上海考公｜1/7出分前先存这份选岗大礼包 · 发布页</title>
+<style>
+  :root { --ink:#1c2b24; --muted:#6b7a72; --line:#dfe5e0; --bg:#f5f7f4; --accent:#1d5c42; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+        font:16px/1.65 -apple-system,"PingFang SC","Helvetica Neue",sans-serif; }
+  .wrap { max-width:720px; margin:0 auto; padding:16px 16px 48px; }
+  .bar { display:flex; justify-content:space-between; align-items:center;
+         font-size:13px; color:var(--muted); margin:4px 0 14px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:14px;
+          padding:16px; margin-bottom:14px; }
+  .label { font-size:12px; letter-spacing:.08em; color:var(--muted); margin-bottom:8px; }
+  #title { font-size:21px; font-weight:700; line-height:1.35; word-break:break-word; }
+  #body { white-space:pre-wrap; word-break:break-word; font-size:15px; line-height:1.75; margin:0; }
+  button { appearance:none; border:0; background:var(--accent); color:#fff;
+           font-size:15px; font-weight:600; padding:11px 16px; border-radius:10px; }
+  button:active { opacity:.8; }
+  .btnrow { margin-top:12px; }
+  .meta { font-size:12px; color:var(--muted); margin-top:8px; }
+  h2 { font-size:15px; margin:22px 0 10px; }
+  .shot { display:block; margin:0 0 14px; }
+  .shot img { width:100%; display:block; border-radius:12px; border:1px solid var(--line); background:#fff; }
+  .shot .cap { font-size:12px; color:var(--muted); margin-top:6px; text-align:center; }
+  .steps { background:#fff; border:1px solid var(--line); border-radius:14px; padding:14px 16px; font-size:14px; }
+  .steps li { margin:4px 0; }
+  .ok { color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar"><span>指北教育 · 手机发布页</span><span>20261218-d5f2</span></div>
+
+  <div class="card">
+    <div class="label">标题</div>
+    <div id="title">上海考公｜1/7出分前先存这份选岗大礼包</div>
+    <div class="meta">宽度 18.5 格（上限 20） · 正文 337 字 · 3 张图</div>
+    <div class="btnrow"><button onclick="cp('title', this)">复制标题</button></div>
+  </div>
+
+  <div class="card">
+    <div class="label">正文 + 话题</div>
+    <pre id="body">1/7 上海省考出分，一人只能报 1 个岗位。等到那天再翻 1091 行职位表，真的来不及。
+
+我把 2027 上海职位表整理成了一个资料包：
+· 1091 个岗位全表：学历、专业、政治面貌、应届、基层、户籍，一眼筛
+· 2032 个专业目录对照：你的专业属于哪一类，能报什么
+· 2024–2027 四年招录变化：从 1257 到 1091，哪些门槛在收紧
+· 18 个常见专业可报数 + 出分后选岗 6 步 + 备注避坑
+· 附官方专业科目考试大纲原件
+
+数字都来自官方职位表和公开职位库，不含报名人数和进面分，预测时间以公告为准。
+电子版，购买后即刻查看；先拿它把能报的岗位圈出来，出分那天不慌。
+
+#上海考公 #上海省考 #公务员考试 #选岗 #2027省考 #考公</pre>
+    <div class="btnrow"><button onclick="cp('body', this)">复制正文</button></div>
+  </div>
+
+  <h2>图片（按 01 → 03 顺序选）</h2>
+  <a class="shot" href="01.png" target="_blank"><img src="01.png" alt="第1张"><div class="cap">01 / 03 · 点开看大图，长按保存</div></a><a class="shot" href="02.png" target="_blank"><img src="02.png" alt="第2张"><div class="cap">02 / 03 · 点开看大图，长按保存</div></a><a class="shot" href="03.png" target="_blank"><img src="03.png" alt="第3张"><div class="cap">03 / 03 · 点开看大图，长按保存</div></a>
+
+  <div class="steps">
+    <b>手动发布</b>
+    <ol>
+      <li>先复制标题和正文，选图按 01 → 03</li>
+      <li>话题在正文末尾，发布前确认每个 # 都变蓝</li>
+      <li>原创声明打开再发</li>
+      <li>发完 30 分钟看有没有「未通过」</li>
+    </ol>
+  </div>
+</div>
+<script>
+function cp(id, btn) {
+  var txt = document.getElementById(id).innerText;
+  var done = function() { var old = btn.textContent; btn.textContent = '已复制'; setTimeout(function(){ btn.textContent = old; }, 1500); };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(txt).then(done).catch(function() { fallback(txt, done); });
+  } else { fallback(txt, done); }
+}
+function fallback(txt, done) {
+  var ta = document.createElement('textarea');
+  ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+  document.body.appendChild(ta); ta.select();
+  try { document.execCommand('copy'); done(); } catch (e) { alert('请长按文字手动复制'); }
+  document.body.removeChild(ta);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>上海考公｜行政本科能报哪些岗？ · 发布页</title>
+<style>
+  :root { --ink:#1c2b24; --muted:#6b7a72; --line:#dfe5e0; --bg:#f5f7f4; --accent:#1d5c42; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+        font:16px/1.65 -apple-system,"PingFang SC","Helvetica Neue",sans-serif; }
+  .wrap { max-width:720px; margin:0 auto; padding:16px 16px 48px; }
+  .bar { display:flex; justify-content:space-between; align-items:center;
+         font-size:13px; color:var(--muted); margin:4px 0 14px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:14px;
+          padding:16px; margin-bottom:14px; }
+  .label { font-size:12px; letter-spacing:.08em; color:var(--muted); margin-bottom:8px; }
+  #title { font-size:21px; font-weight:700; line-height:1.35; word-break:break-word; }
+  #body { white-space:pre-wrap; word-break:break-word; font-size:15px; line-height:1.75; margin:0; }
+  button { appearance:none; border:0; background:var(--accent); color:#fff;
+           font-size:15px; font-weight:600; padding:11px 16px; border-radius:10px; }
+  button:active { opacity:.8; }
+  .btnrow { margin-top:12px; }
+  .meta { font-size:12px; color:var(--muted); margin-top:8px; }
+  h2 { font-size:15px; margin:22px 0 10px; }
+  .shot { display:block; margin:0 0 14px; }
+  .shot img { width:100%; display:block; border-radius:12px; border:1px solid var(--line); background:#fff; }
+  .shot .cap { font-size:12px; color:var(--muted); margin-top:6px; text-align:center; }
+  .steps { background:#fff; border:1px solid var(--line); border-radius:14px; padding:14px 16px; font-size:14px; }
+  .steps li { margin:4px 0; }
+  .ok { color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar"><span>指北教育 · 手机发布页</span><span>20261217-3a30</span></div>
+
+  <div class="card">
+    <div class="label">标题</div>
+    <div id="title">上海考公｜行政本科能报哪些岗？</div>
+    <div class="meta">宽度 15 格（上限 20） · 正文 398 字 · 3 张图</div>
+    <div class="btnrow"><button onclick="cp('title', this)">复制标题</button></div>
+  </div>
+
+  <div class="card">
+    <div class="label">正文 + 话题</div>
+    <pre id="body">指北教育 · 上海考公选岗
+
+用真实职位表，筛一份虚构条件的样本。
+条件（示例，虚构）：行政本科 · 应届 · 党员 · 上海。
+
+全表过完，结果在这：
+可报 190 个，排除 901 个。
+冲 56 · 稳 92 · 保 42。
+排除里最多的三道卡口：性别不符 287 个、学历不符 259 个、基层工作经历不符 120 个。
+
+首推：上海市浦东新区 综合管理类/二级主任科员及以下（招 1 人）（稳妥）
+为什么是它：硬条件全部满足，匹配度在可报岗位里排最前。
+
+筛的过程：
+先把 1091 个岗位按 9 类条件过一遍，
+再按条件匹配和岗位门槛排成冲稳保，
+服务期、体测、备注里容易忽略的，单独标。
+多层规则校验 + 人工复核，每个结论都能复核。
+
+为什么能报、为什么被卡，报告里逐条写着，结论都能复核。
+
+#上海公务员 #省考 #选岗 #考公 #选岗报告 #考公选岗 #2027省考 #体制内</pre>
+    <div class="btnrow"><button onclick="cp('body', this)">复制正文</button></div>
+  </div>
+
+  <h2>图片（按 01 → 03 顺序选）</h2>
+  <a class="shot" href="01.png" target="_blank"><img src="01.png" alt="第1张"><div class="cap">01 / 03 · 点开看大图，长按保存</div></a><a class="shot" href="02.png" target="_blank"><img src="02.png" alt="第2张"><div class="cap">02 / 03 · 点开看大图，长按保存</div></a><a class="shot" href="03.png" target="_blank"><img src="03.png" alt="第3张"><div class="cap">03 / 03 · 点开看大图，长按保存</div></a>
+
+  <div class="steps">
+    <b>手动发布</b>
+    <ol>
+      <li>先复制标题和正文，选图按 01 → 03</li>
+      <li>话题在正文末尾，发布前确认每个 # 都变蓝</li>
+      <li>原创声明打开再发</li>
+      <li>发完 30 分钟看有没有「未通过」</li>
+    </ol>
+  </div>
+</div>
+<script>
+function cp(id, btn) {
+  var txt = document.getElementById(id).innerText;
+  var done = function() { var old = btn.textContent; btn.textContent = '已复制'; setTimeout(function(){ btn.textContent = old; }, 1500); };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(txt).then(done).catch(function() { fallback(txt, done); });
+  } else { fallback(txt, done); }
+}
+function fallback(txt, done) {
+  var ta = document.createElement('textarea');
+  ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+  document.body.appendChild(ta); ta.select();
+  try { document.execCommand('copy'); done(); } catch (e) { alert('请长按文字手动复制'); }
+  document.body.removeChild(ta);
+}
+</script>
+</body>
+</html>
